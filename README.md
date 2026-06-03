@@ -1,2 +1,3 @@
 # gma3-control-companion
-SendOSC companion "/location/1/0/1/press,i,0"
+SetGlobalVariable atem "1"
+SendOSC "companion" "/location/"$"atem""/1/2/press,i,0"
